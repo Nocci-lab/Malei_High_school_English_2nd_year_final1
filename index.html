@@ -303,6 +303,14 @@
     .index-slash-parts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; margin-top:8px; }
     .index-slash-parts a { min-height:44px; display:flex; align-items:center; justify-content:center; padding:4px 0; border:1px solid var(--line); border-radius:9px; background:var(--accent-soft); color:var(--ink); text-decoration:none; font-size:.86rem; font-weight:750; white-space:nowrap; }
     .index-slash-parts a:hover, .index-slash-parts a:focus-visible { outline:2px solid var(--accent); outline-offset:1px; }
+  
+    .workbook-panel { --accent: #087c83; --accent-soft: #e4f4f4; margin-top: 28px; min-height: 0; scroll-margin-top: 20px; }
+    .workbook-panel .description { margin-bottom: 16px; }
+    .workbook-launches { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    .workbook-pdfs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+    .workbook-panel .button { font-size: .96rem; }
+    .workbook-panel .number { letter-spacing: .06em; }
+    @media(max-width: 640px) { .workbook-launches { grid-template-columns: repeat(2, minmax(0, 1fr)); } .workbook-pdfs { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -378,6 +386,28 @@
       </div>
     </header>
 
+
+    <article id="workbook-6-8-menu" class="lesson workbook-panel" aria-labelledby="workbook-6-8-title">
+      <div class="lesson-head">
+        <div>
+          <p class="number">Lesson 6–8 · Workbook · 全215問</p>
+          <h2 id="workbook-6-8-title">ワークブックで総復習</h2>
+        </div>
+        <div class="mascot" aria-hidden="true">📚</div>
+      </div>
+      <p class="description">語彙・熟語・文法・内容理解・リスニングを練習しよう。Lessonを選んで始められます。音声付き・答え合わせと解説あり・学習記録は自動保存。</p>
+      <nav class="workbook-launches" aria-label="ワークブックゲームを始める">
+        <a class="button game" href="Lesson_6-8_Workbook_Game.html">🎮 全215問</a>
+        <a class="button game" href="Lesson_6-8_Workbook_Game.html?lesson=6">Lesson 6</a>
+        <a class="button game" href="Lesson_6-8_Workbook_Game.html?lesson=7">Lesson 7</a>
+        <a class="button game" href="Lesson_6-8_Workbook_Game.html?lesson=8">Lesson 8</a>
+      </nav>
+      <div class="workbook-pdfs">
+        <a class="button" href="Lesson_6-8_Workbook_Fillable.pdf">📝 問題PDF（入力フォーム付き）</a>
+        <a class="button" href="Lesson_6-8_Workbook_Answers.pdf">📖 解答PDF</a>
+      </div>
+    </article>
+
     <h2 class="section-title">Lesson Menu</h2><p class="l7-jump"><a href="#lesson-7-menu">Lesson 7「Nursing in a War Zone」へ ↓</a></p>
 
     <section class="grid" aria-label="教材とゲームの一覧">
@@ -447,6 +477,7 @@
           <a class="button game" href="#lesson6-choice">🎯 4択ゲーム <span class="tag">START</span></a>
           <a class="button game" href="#lesson6-spelling">✏️ スペリングゲーム</a>
           <a class="button game" href="#lesson6-grammar">📝 文法ゲーム</a>
+          <a class="button game" href="Lesson_6-8_Workbook_Game.html?lesson=6">📚 ワークブックゲーム</a>
         </div>
       </article>
 
@@ -460,6 +491,7 @@
           <a class="button game" href="#lesson7-choice">🎯 4択ゲーム <span class="tag">START</span></a>
           <a class="button game" href="#lesson7-spelling">✏️ スペリングゲーム</a>
           <a class="button game" href="#lesson7-grammar">📝 文法ゲーム</a>
+          <a class="button game" href="Lesson_6-8_Workbook_Game.html?lesson=7">📚 ワークブックゲーム</a>
         </div>
       </article>
 
