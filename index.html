@@ -311,6 +311,15 @@
     .workbook-panel .button { font-size: .96rem; }
     .workbook-panel .number { letter-spacing: .06em; }
     @media(max-width: 640px) { .workbook-launches { grid-template-columns: repeat(2, minmax(0, 1fr)); } .workbook-pdfs { grid-template-columns: 1fr; } }
+
+    #lesson-8-menu { --accent:#79446d; --accent-soft:#f1e8f2; scroll-margin-top:20px; }
+    .lesson-jump { display:flex; flex-wrap:wrap; gap:8px; }
+    .lesson-jump a { display:inline-flex; align-items:center; min-height:44px; text-decoration:none; }
+    .lesson-jump a[href="#lesson-8-menu"] { background:#79446d; border-color:#79446d; color:white; }
+    .lesson-jump a:focus-visible { outline:3px solid #79446d; outline-offset:2px; }
+    .lesson-pdf-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+    .lesson-pdf-pair .button { font-size:.9rem; padding:10px; }
+    @media(max-width:380px) { .lesson-pdf-pair { grid-template-columns:1fr; } }
   </style>
 </head>
 <body>
@@ -380,7 +389,7 @@
     <header class="hero">
       <p class="eyebrow">MALEI HIGH SCHOOL · ENGLISH</p>
       <h1>2年生 学年末<br>English Learning Games</h1>
-      <p>好きなLessonから始めよう。4択で意味を確かめたら、スペリングで力試し。文法ゲームや本文シャドーイングも、下のボタンからこの画面で開けます。</p>
+      <p>好きなLessonから始めよう。教材PDFで内容を確かめたら、音読やゲームで力試し。Lesson 8の本文シャドーイング・スラッシュ練習・文法・スペリングも、下のボタンから直接開けます。</p>
       <div class="route" aria-label="おすすめの学習順">
         <span>① 📖 教材</span><b>→</b><span>② 🎯 4択</span><b>→</b><span>③ ✏️ スペリング</span>
       </div>
@@ -408,7 +417,7 @@
       </div>
     </article>
 
-    <h2 class="section-title">Lesson Menu</h2><p class="l7-jump"><a href="#lesson-7-menu">Lesson 7「Nursing in a War Zone」へ ↓</a></p>
+    <h2 class="section-title">Lesson Menu</h2><nav class="l7-jump lesson-jump" aria-label="Lessonを選ぶ"><a href="#lesson-3-menu">Lesson 3</a><a href="#lesson-4-menu">Lesson 4</a><a href="#lesson-5-menu">Lesson 5</a><a href="#lesson-6-menu">Lesson 6</a><a href="#lesson-7-menu">Lesson 7</a><a href="#lesson-8-menu">Lesson 8</a></nav>
 
     <section class="grid" aria-label="教材とゲームの一覧">
       <article id="lesson-3-menu" class="lesson">
@@ -492,6 +501,34 @@
           <a class="button game" href="#lesson7-spelling">✏️ スペリングゲーム</a>
           <a class="button game" href="#lesson7-grammar">📝 文法ゲーム</a>
           <a class="button game" href="Lesson_6-8_Workbook_Game.html?lesson=7">📚 ワークブックゲーム</a>
+        </div>
+      </article>
+
+      <article id="lesson-8-menu" class="lesson" aria-labelledby="lesson-8-title">
+        <div class="lesson-head">
+          <div><p class="number">Lesson 8</p><h2 id="lesson-8-title">Hawaii’s Debate about<br>a Sacred Mountain</h2></div>
+          <div class="mascot" aria-hidden="true">🔭</div>
+        </div>
+        <p class="description">マウナケアの望遠鏡建設をめぐる賛成・反対の意見を読み比べます。全4 Partの本文・和訳・教科書音声に加え、比較表現と接続詞、61の重要語句を練習しましょう。</p>
+        <div class="actions">
+          <a class="button" href="Lesson_8_Hawaii_Materials.pdf">📖 教材PDFを見る</a>
+          <a class="button" href="Lesson_8_Shadowing.html?mode=shadow">🎧 本文シャドーイング</a>
+          <div class="index-slash" role="group" aria-label="Lesson 8 スラッシュ練習">
+            <span class="index-slash-label">スラッシュ練習 <small>Partを選んで開く</small></span>
+            <div class="index-slash-parts">
+              <a href="Lesson_8_Slash_Practice.html?part=1&amp;mode=chunk" aria-label="Lesson 8 Part 1のスラッシュ練習">Part 1</a>
+              <a href="Lesson_8_Slash_Practice.html?part=2&amp;mode=chunk" aria-label="Lesson 8 Part 2のスラッシュ練習">Part 2</a>
+              <a href="Lesson_8_Slash_Practice.html?part=3&amp;mode=chunk" aria-label="Lesson 8 Part 3のスラッシュ練習">Part 3</a>
+              <a href="Lesson_8_Slash_Practice.html?part=4&amp;mode=chunk" aria-label="Lesson 8 Part 4のスラッシュ練習">Part 4</a>
+            </div>
+          </div>
+          <a class="button game" href="Lesson_8_Spelling_Game.html">✏️ スペリングゲーム</a>
+          <a class="button game" href="Lesson_8_Grammar_Game.html">📝 文法ゲーム</a>
+          <div class="lesson-pdf-pair">
+            <a class="button" href="Lesson_8_Grammar_Worksheet.pdf">文法問題PDF</a>
+            <a class="button" href="Lesson_8_Grammar_Answers.pdf">文法解答PDF</a>
+          </div>
+          <a class="button game" href="Lesson_6-8_Workbook_Game.html?lesson=8">📚 ワークブックゲーム</a>
         </div>
       </article>
 
